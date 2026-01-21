@@ -7,4 +7,4 @@
 
 In this repro it takes time to reproduce, but in a real codebase it can happen quickly.
 
-![](repro-2557.m4v)
+<video src="https://github.com/rubnogueira/tsgo-repro-2557/raw/refs/heads/main/repro-2557.mp4">
