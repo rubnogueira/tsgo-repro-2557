@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "commonjs",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "strict": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "composite": true,
+    "skipLibCheck": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "resolveJsonModule": true,
+    "strictFunctionTypes": true,
+    "alwaysStrict": true,
+    "rootDir": "src",
+    "incremental": true,
+    "tsBuildInfoFile": ".buildcache",
+    "libReplacement": false,
+    "erasableSyntaxOnly": false,
+    "noEmit": false,
+    "types": ["node"],
+    "lib": [
+      "esnext",
+      "dom"
+    ],
+    "typeRoots": [],
+    "paths": {
+      "@demo/lib1/src/*": ["../lib1/src/*"]
+    }
+  },
+  "references": [
+    { "path": "../lib1" }
+  ],
+  "include": [
+    "outside-root-on-purpose.ts",
+    "src/**/*.json",
+    "src/**/*.ts",
+  ],
+  "exclude": [
+    "dist",
+    "apiDist",
+    "node_modules",
+    "bower_components",
+    "jspm_packages"
+  ],
+  "ts-node": {
+    "swc": true,
+    "require": ["tsconfig-paths/register"]
+  }
+}

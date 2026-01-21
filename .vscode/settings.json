@@ -1,0 +1,67 @@
+{
+    "debug.javascript.unmapMissingSources": false,
+    "debug.allowBreakpointsEverywhere": true,
+    "editor.codeLens": false,
+    "editor.inlayHints.fontSize": 10,
+    "editor.inlayHints.padding": true,
+    "editor.inlineSuggest.enabled": true,
+    "git.detectSubmodules": false, // Due to performance, vscode slows down because tries to check .git for all submodules
+    "javascript.referencesCodeLens.enabled": true,
+    "javascript.referencesCodeLens.showOnAllFunctions": true,
+    "javascript.preferGoToSourceDefinition": true,
+    "javascript.inlayHints.functionLikeReturnTypes.enabled": true,
+    "javascript.inlayHints.propertyDeclarationTypes.enabled": true, //new
+    // "javascript.inlayHints.variableTypes.enabled": true, //new
+    "javascript.inlayHints.parameterNames.enabled": "all",
+    "javascript.inlayHints.parameterNames.suppressWhenArgumentMatchesName": false,
+    "javascript.inlayHints.parameterTypes.enabled": true,
+    "javascript.inlayHints.variableTypes.suppressWhenTypeMatchesName": false,
+    "json.schemaDownload.enable": true,
+    "typescript.referencesCodeLens.enabled": true,
+    "typescript.tsserver.experimental.enableProjectDiagnostics": false,
+    "typescript.tsserver.enableRegionDiagnostics": false,
+    "typescript.disableAutomaticTypeAcquisition": true,
+    "typescript.preferences.importModuleSpecifier": "relative",
+    "typescript.experimental.useTsgo": true,
+    // Comment if useTsGo is set to false
+    "typescript.tsserver.nodePath": "node", // 
+    "typescript.tsserver.maxTsServerMemory": 6000,
+    //////////////////////////////////////////////
+    "typescript.preferGoToSourceDefinition": true,
+    "typescript.implementationsCodeLens.enabled": true,
+    "typescript.implementationsCodeLens.showOnInterfaceMethods": true,
+    "typescript.inlayHints.propertyDeclarationTypes.enabled": true, //new
+    // "typescript.inlayHints.variableTypes.enabled": true, //new
+    "typescript.inlayHints.enumMemberValues.enabled": true,
+    "typescript.inlayHints.functionLikeReturnTypes.enabled": true,
+    "typescript.inlayHints.parameterNames.enabled": "all",
+    "typescript.inlayHints.parameterNames.suppressWhenArgumentMatchesName": false,
+    "typescript.inlayHints.parameterTypes.enabled": true,
+    "typescript.inlayHints.variableTypes.suppressWhenTypeMatchesName": false,
+    // https://forum.cursor.com/t/how-to-fix-cursor-agent-not-using-default-zsh-shell-on-macos/37734/14
+    "terminal.integrated.shellIntegration.enabled": true,
+    "terminal.integrated.profiles.osx": {
+        "zsh": {
+            "path": "/bin/zsh",
+            "args": ["-l"]
+        },
+        "bash": null
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "oxc.oxc-vscode"
+        //"editor.formatOnSave": true
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "oxc.oxc-vscode"
+        //"editor.formatOnSave": true,
+    },
+    "terminal.integrated.automationProfile.osx": {
+        "path": "/bin/zsh",
+        "args": ["-l"]
+    },
+    "terminal.integrated.defaultProfile.osx": "zsh",
+    "terminal.integrated.gpuAcceleration": "off",
+    "oxc.path.oxfmt": "node_modules/.bin/oxfmt",
+    "oxc.path.oxlint": "node_modules/.bin/oxlint",
+    "oxc.path.tsgolint": "node_modules/.bin/tsgolint",
+}

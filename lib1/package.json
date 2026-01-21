@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/package",
+  "name": "@demo/lib1",
+  "version": "0.0.1",
+  "description": "Library 1 for demo",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "engines": {
+    "node": "^18 || ^24"
+  },
+  "scripts": {},
+  "license": "MIT",
+  "repository": {},
+  "devDependencies": {
+    "@types/node": "^24.10.8",
+    "typescript": "~5.8.3"
+  },
+  "dependencies": {},
+  "pnpm": {}
+}

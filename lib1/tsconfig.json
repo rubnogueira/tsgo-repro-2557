@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "declaration": true,
+    "checkJs": false,
+    "allowJs": false,
+    "outDir": "./dist",
+    "strict": true,
+    "composite": true,
+    "skipLibCheck": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": false,
+    "noImplicitReturns": true,
+    "resolveJsonModule": true,
+    "strictFunctionTypes": true,
+    "alwaysStrict": true,
+    "rootDir": "src",
+    "sourceMap": true,
+    "incremental": true,
+    "tsBuildInfoFile": ".buildcache",
+    "lib": [
+      "es2022",
+      "dom"
+    ],
+    "paths": {}
+  },
+  "references": [],
+  "include": [
+    "src/**/*.json",
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "bower_components",
+    "jspm_packages",
+    "dist"
+  ],
+  "ts-node": {
+    "swc": true,
+    "require": ["tsconfig-paths/register"]
+  }
+}

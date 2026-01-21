@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/package",
+  "name": "@demo/service1",
+  "version": "0.0.1",
+  "description": "new project template",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "engines": {
+    "node": "^18 || ^24"
+  },
+  "scripts": {},
+  "repository": {},
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.0.17",
+    "typescript": "~5.8.3",
+    "vite-tsconfig-paths": "^6.0.4",
+    "vitest": "^4.0.17"
+  },
+  "dependencies": {},
+  "pnpm": {}
+}
